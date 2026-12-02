@@ -1,79 +1,85 @@
-<h1 align="center">Mohamed Ihthisham</h1>
-<h3 align="center">Full-Stack Software Developer · Laravel · MERN · ERPNext</h3>
+<div align="center">
 
-<p align="center">
-  📍 Puttalam, Sri Lanka &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:mohamedihthisham17@gmail.com">Email</a>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:07090d,100:ff9a3c&text=Mohamed%20Ihthisham&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full-Stack%20Engineer%20%C2%B7%20POS%20%C2%B7%20ERP%20%C2%B7%20SaaS&descAlignY=58&descSize=18" alt="Mohamed Ihthisham" />
 
----
+<a href="https://github.com/Ihthi17"><img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=17&pause=1200&color=FF9A3C&center=true&vCenter=true&width=620&lines=Building+POS+and+e-commerce+platforms;Shipping+ERPNext+%28Frappe%29+portals;Designing+real-time+queue+systems;QA+on+BLINX+Enterprise+E-commerce" alt="Typing" /></a>
 
-## 👨‍💻 About
+<br/>
 
-Full-stack developer with 2+ years of experience building and maintaining enterprise web applications. I work with **PHP/Laravel, CodeIgniter, and the MERN stack**, and I support production systems including POS, e-commerce, and ERPNext (Frappe) platforms.
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:mohamedihthisham17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ff9a3c?style=for-the-badge&logo=gmail&logoColor=07090d" /></a>
+<img src="https://img.shields.io/badge/Open%20to-Full--Stack%20%2F%20Backend-16A34A?style=for-the-badge" />
 
-- 🌱 Currently learning: React, FastAPI, NLP, Supabase, TypeScript
-- 🎓 BSc (Hons) Software Engineering, London Metropolitan University (in progress)
-- 📫 Open to full-stack and backend developer roles
+</div>
 
-## 🔧 What I'm Working On
+<br/>
 
-- 🏢 **ERPNext (Frappe) Job Portal:** developing and maintaining a job portal website
-- 📝 **Meeting Minutes Management System:** a custom system with reporting
-- 🧾 **POS Systems:** development, bug fixing, and production support
-- ✅ **QA for BLINX Enterprise POS and BLINX Enterprise E-commerce:** manual testing, bug tracking, and pre-deployment verification
+<table>
+<tr>
+<td width="60%" valign="top">
 
-## 🛠 Tech Stack
+### 🧭 Profile
+Full-stack engineer with **2+ years** building and supporting production **POS, e-commerce, ERP and SaaS** platforms. I own delivery from requirements to release: architecture, implementation, QA and support.
 
-**Backend**
+📍 Puttalam, Sri Lanka  
+🎓 BSc (Hons) Software Engineering, London Metropolitan University (in progress)
 
-![Backend](https://skillicons.dev/icons?i=php,laravel,nodejs,express,py,fastapi)
+</td>
+<td width="40%" valign="top">
 
-**Frontend**
+### 🟢 Now
+- **QA:** BLINX Enterprise E-commerce and POS
+- **Build:** ERPNext (Frappe) job portal
+- **Build:** Meeting Minutes Management System
+- **Learning:** TypeScript, FastAPI, NLP, Supabase
 
-![Frontend](https://skillicons.dev/icons?i=react,js,html,css,bootstrap,jquery)
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
-**Databases**
+### 🚀 Selected work
 
-![Databases](https://skillicons.dev/icons?i=mysql,mongodb,postgres)
+| | Project | Focus | Stack |
+|:-:|---|---|---|
+| ⚡ | [**SMARTQ**](https://github.com/Ihthi17/SMARTQ) | Real-time appointment and queue platform: QR check-in, live wait times, email and SMS alerts, analytics | Node.js · Express 5 · MongoDB · Redis · Socket.IO · React · Docker |
+| 🩺 | [**HealthTrack**](https://github.com/Ihthi17/Health-Track) | Admin platform: RBAC, appointment workflow, audit logs, scheduled backups | ASP.NET Core · EF Core · SQL Server |
+| 🧾 | [**POS-SAAS**](https://github.com/Ihthi17/POS-SAAS) | Cloud point-of-sale as a SaaS product | _add stack_ |
+| 🛠️ | [**Razpaas-Service**](https://github.com/Ihthi17/Razpaas-Service) | Service platform | _add stack_ |
+| 🚆 | [**Railway AI Chatbot**](https://github.com/Ihthi17/sri-lanka-railway-nlp-chatbot) | NLP chatbot for schedules, fares, travel help | FastAPI · React · SQL |
+| 📚 | [**Book Trekker**](https://github.com/Ihthi17/Book_Trekker) | E-commerce store with order tracking and PayHere | PHP · JavaScript |
 
-**Tools**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-![Tools](https://skillicons.dev/icons?i=git,github,linux,wordpress,postman,vscode)
+### 🧰 Stack
+![Backend](https://skillicons.dev/icons?i=php,laravel,nodejs,express,dotnet,py,fastapi&perline=7)
+![Frontend](https://skillicons.dev/icons?i=react,ts,js,tailwind,bootstrap&perline=7)
+![Data](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=7)
+![Tools](https://skillicons.dev/icons?i=docker,git,github,linux,postman&perline=7)
 
-**Platforms and Methods**
+</td>
+<td width="50%" valign="top">
 
-![MERN Stack](https://img.shields.io/badge/MERN%20Stack-000000?style=for-the-badge&logo=mongodb&logoColor=white)
-![ERPNext](https://img.shields.io/badge/ERPNext%20(Frappe)-000000?style=for-the-badge&logo=frappe&logoColor=white)
-![POS Systems](https://img.shields.io/badge/POS%20Systems-000000?style=for-the-badge&logoColor=white)
-![QA Testing](https://img.shields.io/badge/QA%20Testing-000000?style=for-the-badge&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-000000?style=for-the-badge&logo=trello&logoColor=white)
+### 💼 Experience
+**Full-Stack Developer and QA**, BLINX Lanka · Nov 2025 – Now  
+**Junior Software Developer**, The Saltware · Jan – Oct 2025  
+**Software Developer Intern**, BLINX Lanka · Aug 2023 – Apr 2024
 
-## 💼 Experience
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
-| Role | Company | Period |
-|------|---------|--------|
-| Full-Stack Developer (Freelance) | BLINX Lanka Pvt Ltd | Nov 2025 – Present |
-| Junior Software Developer | The Saltware Pvt Ltd | Jan 2025 – Oct 2025 |
-| Software Developer Intern | BLINX Lanka Pvt Ltd | Aug 2023 – Apr 2024 |
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Ihthi17&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ff9a3c&icon_color=ff9a3c" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ihthi17&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ff9a3c" />
 
-## 🚀 Featured Projects
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ihthi17&theme=github-dark-blue&hide_border=true&background=0d1117&ring=ff9a3c&fire=ff9a3c&currStreakLabel=ff9a3c" />
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [Sri Lanka Railway AI Chatbot](https://github.com/Ihthi17/sri-lanka-railway-nlp-chatbot) | NLP chatbot for train schedules, fares, and travel help | FastAPI, React, SQL |
-| [Book Trekker](https://github.com/Ihthi17/Book_Trekker) | E-commerce book store with order tracking and PayHere payments | PHP, JavaScript |
-| Smart Appointment & Queue System | QR check-in, live wait-time tracking, admin dashboard | React, Node.js, Express |
+</td>
+</tr>
+</table>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ihthi17&show_icons=true&theme=dark&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ihthi17&layout=compact&theme=dark&hide_border=true" height="150" />
-</p>
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedihthisham17@gmail.com)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:ff9a3c,100:07090d&section=footer" alt="" />
