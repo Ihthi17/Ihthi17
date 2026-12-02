@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="340" viewBox="0 0 1060 340" role="img" aria-label="Mohamed Ihthisham. Full-stack engineer building platforms businesses run on. 2+ years of production delivery across POS, e-commerce, ERP and SaaS.">
+  <defs>
+    <radialGradient id="g" cx="0.08" cy="0" r="0.75">
+      <stop offset="0" stop-color="#ff9a3c" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff9a3c" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ff9a3c" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1060" height="340" rx="20"/></clipPath>
+    <style>
+      text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+      .rise{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+      @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+      .dot{animation:p 2.4s ease-in-out infinite}
+      @keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
+      .sweep{animation:s 5s ease-in-out infinite}
+      @keyframes s{0%{transform:translateX(-340px)}100%{transform:translateX(1060px)}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#c)">
+    <rect width="1060" height="340" fill="#0b0e14"/>
+    <rect width="1060" height="340" fill="url(#g)"/>
+    <rect x="40" y="76" width="980" height="1" fill="#232b3a"/>
+    <rect class="sweep" x="0" y="75.5" width="340" height="2" fill="url(#sweep)"/>
+    <rect x="40" y="268" width="980" height="1" fill="#232b3a"/>
+    <rect x="220" y="284" width="1" height="38" fill="#232b3a"/>
+    <rect x="460" y="284" width="1" height="38" fill="#232b3a"/>
+    <rect x="810" y="284" width="1" height="38" fill="#232b3a"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1059" height="339" rx="19.5" fill="none" stroke="#232b3a"/>
+
+  <!-- top bar -->
+  <g class="rise" style="animation-delay:.05s">
+    <rect x="40" y="28" width="32" height="32" rx="9" fill="#ff9a3c" fill-opacity="0.12" stroke="#ff9a3c" stroke-opacity="0.5"/>
+    <text x="56" y="49" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffa94d" letter-spacing="0.5">MI</text>
+    <text x="84" y="49" font-size="13" font-weight="600" letter-spacing="2" fill="#eef2f8">MOHAMED IHTHISHAM</text>
+    <rect x="700" y="30" width="320" height="30" rx="15" fill="#4ade80" fill-opacity="0.09" stroke="#4ade80" stroke-opacity="0.35"/>
+    <circle class="dot" cx="719" cy="45" r="4" fill="#4ade80"/>
+    <text x="732" y="49.5" font-size="12" font-weight="500" fill="#86efac">Available for full-stack and backend roles</text>
+  </g>
+
+  <!-- headline -->
+  <g class="rise" style="animation-delay:.2s">
+    <text x="40" y="140" font-size="46" font-weight="700" letter-spacing="-1.2" fill="#eef2f8">Full-stack engineer building</text>
+    <text x="40" y="192" font-size="46" font-weight="700" letter-spacing="-1.2" fill="#eef2f8">platforms businesses <tspan fill="#ffa94d">run on.</tspan></text>
+  </g>
+  <g class="rise" style="animation-delay:.4s">
+    <text x="40" y="228" font-size="16" fill="#8b96a9">2+ years shipping and supporting production POS, e-commerce, ERP and SaaS systems.</text>
+    <text x="40" y="251" font-size="16" fill="#8b96a9">Requirements, architecture, QA and release, owned end to end.</text>
+  </g>
+
+  <!-- facts -->
+  <g class="rise" style="animation-delay:.6s">
+    <text x="40" y="299" font-size="18" font-weight="650" fill="#eef2f8">2+ years</text>
+    <text x="40" y="318" font-size="11" letter-spacing="1.4" fill="#8b96a9">PRODUCTION DELIVERY</text>
+    <text x="240" y="299" font-size="18" font-weight="650" fill="#eef2f8">End to end</text>
+    <text x="240" y="318" font-size="11" letter-spacing="1.4" fill="#8b96a9">REQUIREMENTS TO RELEASE</text>
+    <text x="480" y="299" font-size="18" font-weight="650" fill="#eef2f8">Laravel · Node · .NET · React</text>
+    <text x="480" y="318" font-size="11" letter-spacing="1.4" fill="#8b96a9">PRIMARY STACK</text>
+    <text x="830" y="299" font-size="18" font-weight="650" fill="#eef2f8">Sri Lanka</text>
+    <text x="830" y="318" font-size="11" letter-spacing="1.4" fill="#8b96a9">UTC+05:30</text>
+  </g>
+</svg>

@@ -1,25 +1,17 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Hi, I'm Mohamed. Full-stack engineer building POS, e-commerce, ERP and SaaS platforms." width="100%" />
-
-<a href="https://github.com/Ihthi17"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1300&color=FF9A3C&center=true&vCenter=true&width=640&height=40&lines=Software+Engineering+Undergraduate;Full-Stack+Engineer+%C2%B7+Laravel+%C2%B7+Node+%C2%B7+.NET+%C2%B7+React;Building+POS%2C+ERP+and+SaaS+platforms;QA+on+BLINX+Enterprise+E-commerce" alt="Typing animation" /></a>
-
-🚀 **Turning requirements into reliable production software.**
-Maintainable, secure web applications for businesses that run on them every day.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-dark.svg" alt="Mohamed Ihthisham. Full-stack engineer building platforms businesses run on. 2+ years of production delivery across POS, e-commerce, ERP and SaaS." width="100%" />
+</picture>
 
 <br/>
 
-<a href="https://github.com/Ihthi17?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-ff9a3c?style=for-the-badge&logo=github&logoColor=07090d" alt="Explore projects" /></a>
-<a href="https://github.com/Ihthi17"><img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-121823?style=for-the-badge&logo=github&logoColor=ff9a3c" alt="Follow on GitHub" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mohamedihthisham17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-121823?style=for-the-badge&logo=gmail&logoColor=ff9a3c" alt="Email" /></a>
-<a href="https://ihthi17.github.io/Ihthi17/"><img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-121823?style=for-the-badge&logo=googlechrome&logoColor=ff9a3c" alt="Live portfolio" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Ihthi17&label=Profile%20views&color=ff9a3c&labelColor=121823&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/badge/Based%20in-Sri%20Lanka-121823?style=flat&labelColor=121823&color=ff9a3c" alt="Based in Sri Lanka" />
-<img src="https://img.shields.io/badge/Experience-2%2B%20years-121823?style=flat&color=ff9a3c" alt="2+ years" />
+<a href="https://ihthi17.github.io/Ihthi17/"><img src="https://img.shields.io/badge/Portfolio-ff9a3c?style=flat&logo=googlechrome&logoColor=07090d" alt="Portfolio" /></a>
+<a href="https://github.com/Ihthi17?tab=repositories"><img src="https://img.shields.io/badge/Repositories-21262d?style=flat&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mohamedihthisham17@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
