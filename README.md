@@ -66,10 +66,10 @@
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Ihthi17&show_icons=true&theme=github_dark&hide_border=true&bg_color=0b0e14&title_color=ff9a3c&icon_color=ff9a3c&text_color=c9d1d9" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ihthi17&layout=compact&theme=github_dark&hide_border=true&bg_color=0b0e14&title_color=ff9a3c&text_color=c9d1d9" alt="Top languages" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Ihthi17&show_icons=true&theme=github_dark&border_color=232b3a&bg_color=0b0e14&title_color=ff9a3c&icon_color=ff9a3c&text_color=c9d1d9" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ihthi17&layout=compact&theme=github_dark&border_color=232b3a&bg_color=0b0e14&title_color=ff9a3c&text_color=c9d1d9" alt="Top languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ihthi17&theme=github-dark-blue&hide_border=true&background=0b0e14&ring=ff9a3c&fire=ff9a3c&currStreakLabel=ff9a3c" alt="Contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ihthi17&theme=github-dark-blue&border=232b3a&background=0b0e14&ring=ff9a3c&fire=ff9a3c&currStreakLabel=ff9a3c" alt="Contribution streak" />
 
 <br/>
 
