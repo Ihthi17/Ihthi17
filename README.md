@@ -17,29 +17,29 @@
 
 <br/>
 
-## 👨‍💻 About Me
+## About
 
-| | |
+| Summary | Details |
 |:--|:--|
-| Full-stack engineer with **2+ years** building and supporting production **POS, e-commerce, ERP and SaaS** platforms. I take work from requirements and architecture through implementation, QA and release. | 📍 Puttalam, Sri Lanka<br/>🎓 BSc (Hons) Software Engineering, London Metropolitan University<br/>🧭 Open to full-stack and backend roles<br/>🌱 Learning TypeScript, FastAPI, NLP, Supabase |
+| Full-stack engineer with **2+ years** building and supporting production **POS, e-commerce, ERP and SaaS** platforms. I take work from requirements and architecture through implementation, QA and release. | **Location** &nbsp; Puttalam, Sri Lanka<br/>**Education** &nbsp; BSc (Hons) Software Engineering, London Metropolitan University (in progress)<br/>**Availability** &nbsp; Full-stack and backend roles<br/>**Learning** &nbsp; TypeScript, FastAPI, NLP, Supabase |
 
-## 🟠 Currently
+## Current Work
 
-| Focus | Details |
+| Role | Scope |
 |:--|:--|
-| **QA Engineer** | BLINX Enterprise E-commerce and BLINX Enterprise POS: test planning, regression, defect tracking, pre-deployment sign-off |
+| **QA Engineer** | BLINX Enterprise E-commerce and BLINX Enterprise POS: test planning, regression, defect tracking and pre-deployment sign-off |
 | **Developer** | ERPNext (Frappe) job portal and Meeting Minutes Management System |
-| **Support** | Production POS: new features, bug fixing, incident response |
+| **Support** | Production POS: new features, bug fixing and incident response |
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | | |
 |:--|:--|
-| **[⚡ SMARTQ](https://github.com/Ihthi17/SMARTQ)**<br/>Real-time appointment and queue platform with QR check-in, live wait times, email and SMS alerts and analytics.<br/>![Node](https://img.shields.io/badge/Node.js-121823?style=flat-square&logo=nodedotjs&logoColor=ff9a3c) ![MongoDB](https://img.shields.io/badge/MongoDB-121823?style=flat-square&logo=mongodb&logoColor=ff9a3c) ![Redis](https://img.shields.io/badge/Redis-121823?style=flat-square&logo=redis&logoColor=ff9a3c) ![React](https://img.shields.io/badge/React-121823?style=flat-square&logo=react&logoColor=ff9a3c) | **[🩺 HealthTrack](https://github.com/Ihthi17/Health-Track)**<br/>Admin platform with role-based access, appointment workflow, audit logging and scheduled database backups.<br/>![.NET](https://img.shields.io/badge/ASP.NET%20Core-121823?style=flat-square&logo=dotnet&logoColor=ff9a3c) ![SQL Server](https://img.shields.io/badge/SQL%20Server-121823?style=flat-square&logo=microsoftsqlserver&logoColor=ff9a3c) ![Bootstrap](https://img.shields.io/badge/Bootstrap-121823?style=flat-square&logo=bootstrap&logoColor=ff9a3c) |
-| **[🧾 POS-SAAS](https://github.com/Ihthi17/POS-SAAS)**<br/>Cloud point-of-sale delivered as a SaaS product.<br/>![POS](https://img.shields.io/badge/POS-121823?style=flat-square&logoColor=ff9a3c) ![SaaS](https://img.shields.io/badge/SaaS-121823?style=flat-square&logoColor=ff9a3c) | **[🛠️ Razpaas-Service](https://github.com/Ihthi17/Razpaas-Service)**<br/>Service platform project.<br/>![Web](https://img.shields.io/badge/Web%20App-121823?style=flat-square&logoColor=ff9a3c) |
-| **[🚆 Railway AI Chatbot](https://github.com/Ihthi17/sri-lanka-railway-nlp-chatbot)**<br/>NLP chatbot for train schedules, fares and travel help.<br/>![FastAPI](https://img.shields.io/badge/FastAPI-121823?style=flat-square&logo=fastapi&logoColor=ff9a3c) ![React](https://img.shields.io/badge/React-121823?style=flat-square&logo=react&logoColor=ff9a3c) | **[📚 Book Trekker](https://github.com/Ihthi17/Book_Trekker)**<br/>E-commerce book store with order tracking and PayHere payments.<br/>![PHP](https://img.shields.io/badge/PHP-121823?style=flat-square&logo=php&logoColor=ff9a3c) ![JavaScript](https://img.shields.io/badge/JavaScript-121823?style=flat-square&logo=javascript&logoColor=ff9a3c) |
+| **[SMARTQ](https://github.com/Ihthi17/SMARTQ)**<br/>Real-time appointment and queue platform with QR check-in, live wait times, email and SMS alerts and analytics.<br/>![Node](https://img.shields.io/badge/Node.js-121823?style=flat-square&logo=nodedotjs&logoColor=ff9a3c) ![MongoDB](https://img.shields.io/badge/MongoDB-121823?style=flat-square&logo=mongodb&logoColor=ff9a3c) ![Redis](https://img.shields.io/badge/Redis-121823?style=flat-square&logo=redis&logoColor=ff9a3c) ![React](https://img.shields.io/badge/React-121823?style=flat-square&logo=react&logoColor=ff9a3c) | **[HealthTrack](https://github.com/Ihthi17/Health-Track)**<br/>Admin platform with role-based access, appointment workflow, audit logging and scheduled database backups.<br/>![.NET](https://img.shields.io/badge/ASP.NET%20Core-121823?style=flat-square&logo=dotnet&logoColor=ff9a3c) ![SQL Server](https://img.shields.io/badge/SQL%20Server-121823?style=flat-square&logo=microsoftsqlserver&logoColor=ff9a3c) ![Bootstrap](https://img.shields.io/badge/Bootstrap-121823?style=flat-square&logo=bootstrap&logoColor=ff9a3c) |
+| **[POS-SAAS](https://github.com/Ihthi17/POS-SAAS)**<br/>Cloud point-of-sale delivered as a SaaS product.<br/>![POS](https://img.shields.io/badge/POS-121823?style=flat-square) ![SaaS](https://img.shields.io/badge/SaaS-121823?style=flat-square) | **[Razpaas-Service](https://github.com/Ihthi17/Razpaas-Service)**<br/>Service platform project.<br/>![Web](https://img.shields.io/badge/Web%20App-121823?style=flat-square) |
+| **[Railway AI Chatbot](https://github.com/Ihthi17/sri-lanka-railway-nlp-chatbot)**<br/>NLP chatbot for train schedules, fares and travel help.<br/>![FastAPI](https://img.shields.io/badge/FastAPI-121823?style=flat-square&logo=fastapi&logoColor=ff9a3c) ![React](https://img.shields.io/badge/React-121823?style=flat-square&logo=react&logoColor=ff9a3c) | **[Book Trekker](https://github.com/Ihthi17/Book_Trekker)**<br/>E-commerce book store with order tracking and PayHere payments.<br/>![PHP](https://img.shields.io/badge/PHP-121823?style=flat-square&logo=php&logoColor=ff9a3c) ![JavaScript](https://img.shields.io/badge/JavaScript-121823?style=flat-square&logo=javascript&logoColor=ff9a3c) |
 
-## 🛠 Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -50,9 +50,11 @@
 
 </div>
 
-**Practices:** REST API design · Role-based access and audit logging · Test planning and regression QA · Production support · Agile delivery with Trello · ERPNext (Frappe) customisation
+| Practices |
+|:--|
+| REST API design · Role-based access and audit logging · Test planning and regression QA · Production support · Agile delivery with Trello · ERPNext (Frappe) customisation |
 
-## 💼 Experience
+## Experience
 
 | Role | Company | Period |
 |:--|:--|:--|
@@ -60,19 +62,17 @@
 | Junior Software Developer | The Saltware Pvt Ltd | Jan 2025 – Oct 2025 |
 | Software Developer Intern | BLINX Lanka Pvt Ltd | Aug 2023 – Apr 2024 |
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Ihthi17&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ff9a3c&icon_color=ff9a3c&text_color=c9d1d9" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ihthi17&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ff9a3c&text_color=c9d1d9" alt="Top languages" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Ihthi17&show_icons=true&theme=github_dark&hide_border=true&bg_color=0b0e14&title_color=ff9a3c&icon_color=ff9a3c&text_color=c9d1d9" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ihthi17&layout=compact&theme=github_dark&hide_border=true&bg_color=0b0e14&title_color=ff9a3c&text_color=c9d1d9" alt="Top languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ihthi17&theme=github-dark-blue&hide_border=true&background=0d1117&ring=ff9a3c&fire=ff9a3c&currStreakLabel=ff9a3c" alt="Contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ihthi17&theme=github-dark-blue&hide_border=true&background=0b0e14&ring=ff9a3c&fire=ff9a3c&currStreakLabel=ff9a3c" alt="Contribution streak" />
 
 <br/>
 
-**Let's build something reliable.** &nbsp; [Email](mailto:mohamedihthisham17@gmail.com) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:ff9a3c,100:07090d&section=footer" width="100%" alt="" />
+**Open to full-stack and backend roles.** &nbsp; [Email](mailto:mohamedihthisham17@gmail.com) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · [Portfolio](https://ihthi17.github.io/Ihthi17/)
 
 </div>
